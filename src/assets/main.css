@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .bg-white\/8 { background-color: rgba(255,255,255,0.08); }
+  .bg-black\/8 { background-color: rgba(0,0,0,0.08); }
+  .border-white\/8 { border-color: rgba(255,255,255,0.08); }
+  .hover\:bg-white\/15:hover { background-color: rgba(255,255,255,0.15); }
+  .hover\:bg-white\/8:hover { background-color: rgba(255,255,255,0.08); }
+}
